@@ -1,0 +1,352 @@
+PERSONAL INFORMATION DATABASE
+================================
+
+PROFILE INFORMATION
+-------------------
+Name: Rajesh Kumar
+Date of Birth: 15th March 1990
+Aadhar Number: 4567-8901-2345
+PAN Number: ABCDE1234F
+Address: Flat 301, Green Valley Apartments, Koramangala, Bangalore, Karnataka - 560034
+Phone: +91-9876543210
+Email: rajesh.kumar@email.com
+Occupation: Software Engineer
+Company: Tech Solutions Pvt Ltd
+Annual Income: ₹18,00,000
+
+
+FAMILY DETAILS
+--------------
+Father: Suresh Kumar
+  - Occupation: Retired Bank Manager
+  - Phone: +91-9123456780
+  - Address: Same as above
+  - Date of Birth: 10th June 1960
+
+Mother: Lakshmi Kumar
+  - Occupation: Teacher (Retired)
+  - Phone: +91-9123456781
+  - Date of Birth: 25th August 1962
+
+Spouse: Priya Sharma
+  - Date of Birth: 20th July 1992
+  - Occupation: Marketing Manager
+  - Company: Digital Media Corp
+  - Phone: +91-9876543211
+  - Aadhar: 6789-0123-4567
+
+Children:
+  1. Aarav Kumar
+     - Date of Birth: 5th January 2018
+     - School: Bright Future International School, Bangalore
+     - Class: 1st Grade
+     - Aadhar: 7890-1234-5678
+
+  2. Ananya Kumar
+     - Date of Birth: 12th September 2020
+     - Preschool: Little Stars Playschool, Bangalore
+
+
+EVENTS & CELEBRATIONS
+---------------------
+
+Wedding Anniversary - 2023
+Date: 14th February 2023
+Location: Taj Hotel, Bangalore
+Guests Attended (30 people):
+From Bangalore:
+  - Amit Patel (Best Friend) - 9876543212
+  - Sneha Reddy (College Friend) - 9876543213
+  - Karan Mehta (Colleague) - 9876543214
+  - Divya Sharma (Priya's Sister) - 9876543215
+  - Rohit Singh (Neighbor) - 9876543216
+
+From Mumbai:
+  - Vikram Desai (Uncle) - 9876543217
+  - Meera Desai (Aunt) - 9876543218
+  - Arjun Patil (Cousin) - 9876543219
+
+From Delhi:
+  - Rahul Verma (School Friend) - 9876543220
+  - Pooja Gupta (Priya's Colleague) - 9876543221
+
+From Hyderabad:
+  - Sanjay Reddy (Old College Mate) - 9876543222
+  - Kavya Iyer (Priya's Friend) - 9876543223
+
+From Pune:
+  - Manish Joshi (Business Partner) - 9876543224
+  - Anjali Kulkarni (Friend) - 9876543225
+
+
+Aarav's 5th Birthday Party - 2023
+Date: 5th January 2023
+Location: Home, Green Valley Apartments
+Theme: Superhero Party
+Guests Attended (20 kids + parents):
+Children from Bangalore:
+  - Aryan (Classmate) with parents Sunil & Rita
+  - Ishaan (Neighbor's son) with parents Raj & Neha
+  - Zara (Cousin) with parents Vikram & Meera from Mumbai
+  - Reyansh (Friend) with parents Amit & Sneha
+  - Aadhya (Playmate) with parents Karan & Divya
+
+Activities:
+  - Magic Show by Mr. Wonder (Cost: ₹5,000)
+  - Cake from Sweet Treats Bakery (Cost: ₹3,500)
+  - Return Gifts: Toy Cars (Cost: ₹2,000)
+Total Expense: ₹10,500
+
+
+Housewarming Party - 2022
+Date: 10th September 2022
+Location: Green Valley Apartments, Flat 301
+Guests Attended (45 people):
+Relatives from Different Cities:
+  - 12 people from Mumbai (Including parents)
+  - 8 people from Delhi
+  - 6 people from Hyderabad
+  - 5 people from Pune
+  - 14 people from Bangalore (Local friends)
+
+Special Notes:
+  - Pandit Ji from Bangalore performed Griha Pravesh Puja
+  - Catering by Bangalore Caterers (Cost: ₹25,000)
+  - Gifts received worth approximately ₹1,50,000
+
+
+FINANCIAL INFORMATION
+---------------------
+
+Bank Accounts:
+1. HDFC Bank
+   - Account Number: 1234567890
+   - Branch: Koramangala, Bangalore
+   - Type: Savings Account
+   - Current Balance: ₹4,50,000
+
+2. ICICI Bank
+   - Account Number: 0987654321
+   - Branch: Indiranagar, Bangalore
+   - Type: Salary Account
+   - Current Balance: ₹2,30,000
+
+3. SBI Bank
+   - Account Number: 5678901234
+   - Branch: MG Road, Bangalore
+   - Type: Fixed Deposit
+   - Amount: ₹10,00,000
+   - Maturity Date: 15th March 2025
+
+Credit Cards:
+1. HDFC Regalia
+   - Card Number: **** **** **** 1234
+   - Credit Limit: ₹3,00,000
+   - Outstanding: ₹45,000
+
+2. ICICI Amazon Pay
+   - Card Number: **** **** **** 5678
+   - Credit Limit: ₹2,00,000
+   - Outstanding: ₹12,000
+
+
+Insurance Policies:
+1. Life Insurance - LIC Jeevan Anand
+   - Policy Number: 123456789
+   - Sum Assured: ₹50,00,000
+   - Premium: ₹25,000 per year
+   - Nominee: Priya Sharma (Spouse)
+
+2. Health Insurance - Star Health Family Floater
+   - Policy Number: SH987654321
+   - Coverage: ₹10,00,000
+   - Members Covered: Rajesh, Priya, Aarav, Ananya
+   - Premium: ₹18,000 per year
+
+3. Vehicle Insurance - Car
+   - Vehicle: Honda City 2020
+   - Registration: KA-01-AB-1234
+   - Policy Number: VI246813579
+   - Coverage: ₹8,00,000
+   - Premium: ₹12,000 per year
+
+
+PROPERTY DETAILS
+----------------
+Current Residence:
+  - Address: Flat 301, Green Valley Apartments, Koramangala, Bangalore
+  - Property Type: 3 BHK Apartment
+  - Area: 1500 sq ft
+  - Purchase Date: 1st August 2022
+  - Purchase Price: ₹1,20,00,000
+  - Home Loan: ₹80,00,000 (HDFC Bank)
+  - Monthly EMI: ₹75,000
+  - Loan Tenure: 20 years
+  - Co-owner: Priya Sharma
+
+Ancestral Property:
+  - Location: Village Rampur, Uttar Pradesh
+  - Type: Agricultural Land
+  - Area: 2 acres
+  - Inherited from: Father (Suresh Kumar)
+  - Current Value: ₹30,00,000
+
+
+VEHICLE INFORMATION
+-------------------
+1. Honda City (Personal Car)
+   - Model Year: 2020
+   - Color: Pearl White
+   - Registration: KA-01-AB-1234
+   - Purchase Date: 15th May 2020
+   - Purchase Price: ₹12,00,000
+   - Current Market Value: ₹8,00,000
+
+2. Royal Enfield Classic 350 (Bike)
+   - Model Year: 2019
+   - Color: Black
+   - Registration: KA-01-CD-5678
+   - Purchase Date: 10th March 2019
+   - Purchase Price: ₹1,80,000
+
+
+MEDICAL INFORMATION
+-------------------
+Blood Group: O Positive
+Allergies: None
+Regular Medications: None
+Last Health Checkup: 20th December 2023
+  - Blood Pressure: 120/80 (Normal)
+  - Cholesterol: 180 mg/dL (Normal)
+  - Blood Sugar: 95 mg/dL (Normal)
+  - BMI: 24.5 (Normal)
+
+Family Medical History:
+  - Father: Diabetes (Controlled)
+  - Mother: Blood Pressure (Controlled)
+
+Regular Doctor: Dr. Anil Sharma
+  - Specialization: General Physician
+  - Hospital: Apollo Hospital, Bangalore
+  - Phone: +91-9876543230
+
+
+EDUCATION & CAREER
+------------------
+Education:
+  - B.Tech in Computer Science
+    University: IIT Delhi
+    Year: 2008-2012
+    CGPA: 8.5/10
+
+  - M.Tech in Software Engineering
+    University: IIIT Bangalore
+    Year: 2012-2014
+    CGPA: 8.8/10
+
+Work Experience:
+  Current Company: Tech Solutions Pvt Ltd, Bangalore
+    - Designation: Senior Software Engineer
+    - Joining Date: 1st June 2019
+    - Current Salary: ₹18,00,000 per annum
+    - Reporting Manager: Mr. Sanjay Mehta
+    - Team Size: 10 members
+    - Projects: AI/ML, Cloud Computing
+
+  Previous Company: InfoTech Systems, Bangalore
+    - Designation: Software Engineer
+    - Duration: July 2014 - May 2019 (5 years)
+    - Last Salary: ₹12,00,000 per annum
+
+
+CONTACT NETWORK
+---------------
+Emergency Contacts:
+1. Priya Sharma (Wife): +91-9876543211
+2. Suresh Kumar (Father): +91-9123456780
+3. Amit Patel (Best Friend, Bangalore): +91-9876543212
+4. Dr. Anil Sharma (Doctor): +91-9876543230
+
+Close Friends in Bangalore:
+  - Amit Patel: +91-9876543212
+  - Sneha Reddy: +91-9876543213
+  - Karan Mehta: +91-9876543214
+  - Rohit Singh: +91-9876543216
+
+Relatives in Other Cities:
+Mumbai:
+  - Vikram Desai (Uncle): +91-9876543217
+  - Meera Desai (Aunt): +91-9876543218
+  - Arjun Patil (Cousin): +91-9876543219
+
+Delhi:
+  - Rahul Verma (School Friend): +91-9876543220
+
+Hyderabad:
+  - Sanjay Reddy: +91-9876543222
+
+Pune:
+  - Manish Joshi: +91-9876543224
+
+
+IMPORTANT DATES
+---------------
+Birthdays:
+  - Rajesh: 15th March
+  - Priya: 20th July
+  - Aarav: 5th January
+  - Ananya: 12th September
+  - Suresh Kumar (Father): 10th June
+  - Lakshmi Kumar (Mother): 25th August
+
+Anniversaries:
+  - Wedding Anniversary: 14th February
+  - Work Anniversary: 1st June
+
+Loan/Policy Renewals:
+  - Home Loan EMI: 1st of every month
+  - Life Insurance Premium: 15th March (yearly)
+  - Health Insurance: 20th April (yearly)
+  - Vehicle Insurance: 15th May (yearly)
+
+
+TRAVEL HISTORY (2023)
+----------------------
+1. Goa Family Trip
+   - Dates: 1st May - 7th May 2023
+   - Travelers: Rajesh, Priya, Aarav, Ananya
+   - Hotel: Taj Exotica, Goa
+   - Total Expense: ₹85,000
+   - Highlights: Beach, Water Sports, Portuguese Fort
+
+2. Delhi Visit (Family Function)
+   - Dates: 15th June - 20th June 2023
+   - Purpose: Cousin's Wedding
+   - Stayed at: Uncle's House
+   - People Met: Rahul Verma, Pooja Gupta, Extended Family
+
+3. Mumbai Business Trip
+   - Dates: 10th September - 12th September 2023
+   - Purpose: Client Meeting
+   - Hotel: The Oberoi, Mumbai
+   - Expense: ₹35,000 (Reimbursed by Company)
+   - Meetings: With Vikram Desai (Uncle) on 11th September
+
+
+SUBSCRIPTIONS & MEMBERSHIPS
+----------------------------
+Active Subscriptions:
+  - Netflix: ₹799/month
+  - Amazon Prime: ₹1,499/year
+  - Spotify: ₹119/month
+  - Gym Membership (Gold's Gym): ₹2,500/month
+  - Newspaper (Times of India): ₹350/month
+
+Club Memberships:
+  - Bangalore Club: Member since 2022
+    Annual Fee: ₹25,000
+    Member ID: BC-2022-1234
+
+Professional Memberships:
+  - IEEE: Member ID: IEEE-123456
+  - ACM: Member ID: ACM-789012

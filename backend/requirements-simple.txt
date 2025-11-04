@@ -1,0 +1,24 @@
+# Core RAG dependencies - simplified for Python 3.13
+fastapi
+uvicorn
+pydantic
+
+# Document processing
+pypdf
+python-docx
+python-multipart
+
+# Embeddings and vector search
+sentence-transformers
+faiss-cpu
+numpy
+scikit-learn
+
+# LLM integration
+ollama
+requests
+
+# Utilities
+python-dotenv
+tqdm
+pandas

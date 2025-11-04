@@ -1,0 +1,659 @@
+1. UI/UX Bug Fixing and Frontend Enhancement in Logi-Leads Platform
+
+🔍 Overview
+
+At the beginning primary responsibility was to analyze, identify, and resolve UI/UX issues in the existing Logi-Leads web platform.
+Logi-Leads is a lead management and client-tracking system used for sales and logistics operations. Your work focused on ensuring smooth user interaction, responsive design, and bug-free user experience across different devices.
+
+contributed to improving frontend components, API integrations, and interface consistency according to the updated design guidelines provided by the UI/UX team.
+
+⚙️ Key Responsibilities
+1. UI/UX Bug Fixing
+
+Reviewed the existing frontend layouts and identified misalignments, broken elements, and inconsistent color schemes.
+
+Fixed button styling, text overlap, and spacing issues in forms and dashboards.
+
+Ensured responsive design compatibility for mobile, tablet, and desktop screens using Tailwind CSS and Flex/Grid systems.
+
+Corrected font scaling and padding inconsistencies across different screen sizes using Tailwind’s responsive classes (sm:, md:, lg:).
+
+2. Navigation & Layout Improvements
+
+Fixed navbar responsiveness — handled dropdown behavior and alignment of logo and menu items.
+
+Adjusted sidebar toggling behavior for mobile view.
+
+Implemented smooth transitions and hover effects for better interactivity.
+
+Updated routing in Next.js to ensure correct navigation between dashboard components.
+
+3. Form Validation & Input Fixes
+
+Resolved issues with input field validation and placeholder alignment.
+
+Improved error message display for invalid form submissions.
+
+Connected frontend form submissions correctly with backend APIs through Redux Toolkit Query.
+
+Ensured the correct API endpoints were called for creating, updating, and deleting leads.
+
+4. Performance Optimization
+
+Reduced unnecessary re-renders by implementing React memoization.
+
+Optimized image loading using Next.js <Image /> component for lazy loading and improved page speed.
+
+Cleaned up unused components and redundant state logic.
+
+5. Accessibility & User Experience
+
+Added proper alt text and ARIA labels for accessibility compliance.
+
+Improved keyboard navigation support and button focus states.
+
+Adjusted color contrasts for better visibility under dark/light themes.
+
+
+
+
+2. Overview
+
+This project aimed to build a robust face detection and recognition system that could integrate seamlessly into the Django-based Logi-Leads platform for biometric authentication.
+
+The system was developed in three major phases:
+
+Prototype using MediaPipe — fast face detection but low recognition accuracy.
+
+Integration of InsightFace (ArcFace-based model) — improved recognition reliability.
+
+Model Tuning and System Optimization (CPU & GPU) — enhanced accuracy and real-time performance.
+
+Phase 1 — MediaPipe Prototype (Initial Development using Django)
+Objective
+
+To build a basic face detection and recognition system from scratch using MediaPipe integrated with the Django REST Framework (DRF) backend.
+
+Implementation
+
+Used MediaPipe Face Detection module for bounding box extraction and landmarks.
+
+Built Django endpoints to accept uploaded images and run detection.
+
+Implemented a simple face verification approach by comparing extracted features (using OpenCV histograms / embeddings) — to demonstrate the basic workflow.
+
+Advantages
+
+Lightweight and easy to integrate.
+
+Runs efficiently on CPU-only environments with low power consumption.
+
+Excellent for real-time face tracking and multi-face detection.
+
+Limitations
+
+MediaPipe is primarily a face detector, not a recognizer.
+
+Recognition accuracy was low (~70%) due to:
+
+Poor discriminative embeddings.
+
+Limited ability to differentiate similar faces.
+
+No built-in face encoding model.
+
+Phase 2 — InsightFace Integration (ArcFace Model)
+Objective
+
+To improve recognition accuracy using a deep learning–based embedding extractor (InsightFace).
+
+Implementation
+
+Used InsightFace (ArcFace) for face embedding generation.
+
+Detection handled by MediaPipe / RetinaFace → aligned and cropped faces.
+
+Recognition via cosine similarity between extracted embeddings and stored user embeddings.
+
+Deployed inference inside Django API endpoints for real-time verification.
+
+Results
+
+Recognition accuracy increased to ~94–97% on internal datasets.
+
+Robust under different lighting, pose, and facial expressions.
+
+Embedding comparisons are fast and efficient for large-scale verification.
+
+Why InsightFace (ArcFace)
+
+Trained with Additive Angular Margin Loss, improving inter-class separability.
+
+Generates 512-dimensional embeddings that are highly discriminative.
+
+Supports both CPU and GPU acceleration (CUDA / TensorRT).
+
+Phase 3 — Accuracy & Performance Optimization
+1. Model Fine-Tuning
+
+Fine-tuned the InsightFace model on custom internal data (collected during testing sessions).
+
+Implemented transfer learning: froze lower layers, trained upper layers with a low learning rate.
+
+Augmented dataset using brightness, rotation, and occlusion transformations.
+
+Improved accuracy to ~98.5%, lowering FAR (False Acceptance Rate) and FRR (False Rejection Rate).
+
+2. Preprocessing Enhancements
+
+Added face alignment using MediaPipe landmarks (eyes and mouth corners).
+
+Normalized image sizes to 112×112, ensuring consistent embedding quality.
+
+Filtered out low-quality or blurry detections automatically.
+
+
+CPU to GPU Transition
+
+Initially, the face recognition system was developed and tested on a CPU-only setup, which was sufficient during the prototype stage. However, as the model complexity increased and real-time recognition became a requirement, processing on CPU introduced noticeable latency.
+
+RANGES FOR THE BOTH CPU AND GPU IMPLEMENTED
+
+
+3. Fingerprint Detection & Recognition (ACE Detection)
+Overview
+
+This module was developed to enable biometric fingerprint authentication within the Logi-Leads platform.
+
+The goal was to design and deploy a reliable fingerprint detection and matching system, capable of verifying user identities using fingerprint images with high accuracy and real-time performance.
+
+The work was carried out in three major phases:
+
+Classical Model (ORB-based Matching) — Initial Implementation.
+
+Deep Learning Model (Siamese Network from GitHub Integration).
+
+Model Tuning, Preprocessing, and GPU Migration for Accuracy & Speed Optimization.
+
+Phase 1 — ORB Descriptor–Based Fingerprint Matching
+Objective
+
+To build the first working version of the fingerprint matching system using OpenCV-based ORB (Oriented FAST and Rotated BRIEF) feature extraction.
+
+Implementation
+
+Preprocessed fingerprint images using:
+
+Grayscale conversion
+
+Gaussian blur
+
+Adaptive thresholding
+
+CLAHE (Contrast Limited Adaptive Histogram Equalization)
+
+Extracted ORB keypoints and descriptors for each fingerprint.
+
+Compared two fingerprints using BFMatcher (Brute Force Matcher) based on descriptor distance.
+
+Integrated the system into a Django REST API to upload, process, and match fingerprints.
+
+Result
+
+Successfully matched identical prints under controlled conditions.
+
+However, accuracy was limited (~80–85%) due to:
+
+Rotation and lighting variations.
+
+Partial or low-quality fingerprints.
+
+Noise and skin dryness affecting minutiae extraction.
+
+Conclusion
+
+The ORB-based method was lightweight and fast, but not reliable enough for large-scale or real-world fingerprint verification.
+Hence, the next phase focused on deep learning–based fingerprint matching.
+
+Phase 2 — Deep Learning Model (Siamese Network Integration)
+Objective
+
+To achieve higher accuracy using deep learning–based fingerprint recognition via a Siamese neural network.
+
+Model Source
+
+Integrated the Siamese Network architecture from the GitHub repository:
+🔗 https://github.com/utsav-195/fingerprint-recognition-using-siamese-network-with-retraining
+
+Implementation
+
+The Siamese model was designed to learn embedding vectors for each fingerprint image.
+
+Each training batch contained pairs of images:
+
+Positive pairs: same fingerprint.
+
+Negative pairs: different fingerprints.
+
+The model learned to minimize the contrastive loss — bringing similar fingerprints closer in embedding space and pushing dissimilar ones apart.
+
+Architecture Summary
+
+Convolutional Neural Network (CNN) as the base feature extractor.
+
+Two identical CNN branches share weights.
+
+Output embeddings compared using Euclidean distance.
+
+Final layer trained using contrastive loss.
+
+Integration with Django Backend
+
+Developed API endpoints to register fingerprints and perform verification.
+
+During registration, embeddings were extracted and stored in the database.
+
+During verification, embeddings were generated again and compared using a distance threshold.
+
+Performance
+Stage	Model	Accuracy (%)	Verification Time
+ORB-based (Phase 1)	Classical	82.4	120 ms
+Siamese (pretrained)	Deep Learning	93.8	70 ms
+Siamese (fine-tuned)	Custom dataset	97.6	60 ms
+Phase 3 — Model Tuning, Preprocessing & GPU Migration
+1. Preprocessing Enhancements
+
+To improve feature quality before feeding data into the model:
+
+Applied Gabor filters for ridge enhancement.
+
+Removed noise using Fourier Transform–based filtering.
+
+Performed ROI extraction (Region of Interest) to crop the core area of the fingerprint.
+
+Normalized ridge thickness and contrast for consistent feature maps.
+
+2. Model Fine-Tuning
+
+Fine-tuned the Siamese model using locally collected fingerprint datasets (different sensors and lighting conditions).
+
+Augmented data with rotation, translation, and partial crop to simulate real-world variability.
+
+Adjusted contrastive loss margin to balance between false matches and false rejections.
+
+Achieved accuracy of 97.6% with a low False Match Rate (FMR) and False Non-Match Rate (FNMR).
+
+4. Infinite Loop Animation — Geekonomy Website (Built with GSAP)
+Overview
+
+As part of the frontend enhancements for the Geekonomy website, I designed and implemented a visually engaging infinite loop animation from scratch using GSAP (GreenSock Animation Platform). The animation was intended to add subtle motion to the hero area and background elements, improving user engagement while maintaining site performance and accessibility.
+
+Objective
+
+Create a smooth, GPU-friendly infinite animation that loops seamlessly.
+
+Ensure the animation is lightweight, responsive, and pauses appropriately (e.g., on tab hidden or when user prefers reduced motion).
+
+Integrate cleanly into the Next.js frontend with proper lifecycle management and minimal re-renders.
+
+Key Features
+
+Seamless infinite looping using GSAP timelines with repeat: -1.
+
+Layered parallax effect with multiple elements moving at different speeds for depth.
+
+SVG-based shapes and CSS backgrounds for crisp, resolution-independent visuals.
+
+Responsive behavior: different animation parameters for mobile vs desktop.
+
+Accessibility-minded: respects prefers-reduced-motion and stops animation on page visibility loss.
+
+Clean unmounting in React to prevent memory leaks.
+
+Implementation Details
+Design approach
+
+Created 3 visual layers: foreground, midground, background. Each layer had independent horizontal movement speeds to create parallax.
+
+Used SVG shapes (or repeated SVG patterns) for crisp scaling and small file size.
+
+The animation loop is continuous — elements are positioned so when one copy slides out of view, another slides in to create a seamless repeating effect.
+
+Core GSAP concept
+
+A single gsap.timeline({ repeat: -1, defaults: { ease: "none" } }) drives repeating motion.
+
+Offset duplicates of the same element are placed side-by-side. The timeline animates their x-position by 100% of their width, then loops.
+
+modifiers plugin or wrap() logic can be used to ensure elements reset smoothly for infinite effect.
+
+5. During the Horrila project,contributions focused on functional testing, template development: Pay Slip generation, Email SMTP configuration, and Job Position/Role management. I
+1. Pay Slip Template
+Objective
+
+To develop and integrate a professional and responsive pay slip template that can be generated dynamically and downloaded or emailed to employees.
+
+Implementation
+
+Designed a HTML + CSS pay slip template with responsive layout.
+
+Integrated backend generation of pay slips via Django or Node.js APIs.
+
+Included dynamic data binding for employee information:
+
+Employee Name
+
+ID/Code
+
+Pay period
+
+Basic salary, allowances, deductions, net pay
+
+Used PDF generation libraries such as wkhtmltopdf or WeasyPrint to render pay slips server-side.
+
+Ensured template supports multi-browser rendering and print-friendly styling.
+
+Testing
+
+Verified data correctness for multiple employee entries.
+
+Tested different salary breakdown scenarios.
+
+Checked PDF download functionality across browsers and devices.
+
+Validated print layout and margins to ensure compliance with payroll standards.
+
+2. Email SMTP Configuration
+Objective
+
+To enable automated emailing of pay slips and notifications directly from Horrila.
+
+Implementation
+
+Configured SMTP server in project settings:
+
+Host
+
+Port
+
+Encryption method (SSL/TLS)
+
+Username/password credentials.
+
+Integrated email sending service using Django’s EmailMessage or Node.js’s nodemailer.
+
+Configured dynamic email content templates for:
+
+Pay slip delivery
+
+Job role updates
+
+Notifications and alerts.
+
+Added logging for email delivery status.
+
+Testing
+
+Verified SMTP connectivity using test accounts.
+
+Ensured email formatting renders correctly in major clients (Gmail, Outlook, etc.).
+
+Tested attachment inclusion (PDF pay slips).
+
+Verified secure SMTP connection and credential handling.
+
+Conducted error handling tests for invalid credentials and unreachable SMTP servers.
+
+🧪 Functional Testing Overview
+1. Work Type Configuration
+
+Objective: Ensure accurate categorization and management of work types (e.g., Work From Office, Work From Home).
+
+Test Scenarios:
+
+Verify the creation and modification of work type entries.
+
+Ensure employees can request changes to their work type for specific periods.
+
+Validate the approval workflow for work type requests.
+
+Confirm automatic reversion to default work type after the requested period ends.
+
+Outcome: All functionalities performed as expected, with no discrepancies noted.
+
+2. Attendance Management
+
+Objective: Accurately track and monitor employee attendance.
+
+Test Scenarios:
+
+Check for the correct recording of attendance entries.
+
+Validate the application of grace time and attendance break points.
+
+Ensure proper handling of overtime and attendance validation conditions.
+
+Verify that attendance data aligns with company policies and regulations.
+
+Outcome: All attendance records were accurately captured and aligned with organizational policies.
+
+3. Employee Type Configuration
+
+Objective: Define and manage various employee categories (e.g., Permanent, Contractual).
+
+Test Scenarios:
+
+Ensure correct assignment of employee types during profile creation.
+
+Validate that employee type influences payroll and benefits calculations appropriately.
+
+Confirm that employee type settings are reflected in reporting and analytics.
+
+Outcome: Employee types were correctly assigned and impacted related modules as intended.
+
+4. Job Role and Position Configuration
+
+Objective: Accurately define job roles and positions within the organization.
+
+Test Scenarios:
+
+Verify the creation and modification of job roles and positions.
+
+Ensure employees are assigned to the correct roles and positions.
+
+Validate that role-specific permissions and access levels are correctly applied.
+
+Outcome: All roles and positions were accurately configured, with appropriate access controls in place.
+
+5. Shift Management
+
+Objective: Effectively manage employee shift schedules.
+
+Test Scenarios:
+
+Verify the creation and assignment of shifts to employees.
+
+Ensure employees can request shift changes or reallocations.
+
+Validate the approval process for shift requests.
+
+Confirm that shift changes are reflected in attendance and payroll modules.
+
+Outcome: Shift management functionalities operated seamlessly, with all requests processed accurately.
+
+6. Recruitment Module
+
+Objective: Streamline and optimize the recruitment process.
+
+Test Scenarios:
+
+Verify the creation and management of job postings.
+
+Ensure candidate applications are correctly received and tracked.
+
+Validate the interview scheduling and feedback mechanisms.
+
+Confirm the seamless transition of selected candidates to the onboarding process.
+
+Outcome: All recruitment workflows functioned as intended, facilitating efficient candidate management.
+
+7. Onboarding Process
+
+Objective: Facilitate a smooth transition for new hires into the organization.
+
+Test Scenarios:
+
+Ensure new employee profiles are accurately created.
+
+Validate the assignment of onboarding tasks and documentation.
+
+Confirm the scheduling of orientation sessions.
+
+Verify the completion tracking of onboarding activities.
+
+Outcome: The onboarding process was seamless, with all tasks and sessions properly aligned.
+
+8. Payroll Management
+
+Objective: Ensure accurate and timely payroll processing.
+
+Test Scenarios:
+
+Verify the integration of attendance and leave data into payroll calculations.
+
+Ensure correct tax deductions and compliance with statutory requirements.
+
+Validate the generation of payslips and their distribution to employees.
+
+Confirm the processing of bonuses, incentives, and reimbursements.
+
+Outcome: Payroll calculations were accurate, with all components correctly processed.
+
+9. Performance Management System (PMS)
+
+Objective: Track and evaluate employee performance effectively.
+
+Test Scenarios:
+
+Ensure the creation and assignment of performance goals.
+
+Validate the feedback and appraisal mechanisms.
+
+Confirm the alignment of individual performance with organizational objectives.
+
+Verify the generation of performance reports and analytics.
+
+Outcome: The PMS module operated as expected, providing comprehensive performance insights.
+
+10. Offboarding Process
+
+Objective: Manage employee exits smoothly and compliantly.
+
+Test Scenarios:
+
+Verify the initiation of offboarding procedures.
+
+Ensure the completion of exit interviews and documentation.
+
+Validate the settlement of dues and return of company assets.
+
+Confirm the deactivation of employee access to company systems.
+
+Outcome: Offboarding processes were executed efficiently, ensuring compliance and documentation.
+
+5.RCS LAW FIRM 
+📰 Media Page
+
+Objective: Showcase the firm's involvement in significant legal matters, media appearances, and notable case updates.
+
+Content Structure:
+
+Introduction:
+
+Brief overview of the firm's media presence and commitment to transparency.
+
+Featured Articles:
+
+Highlight key articles and news pieces where the firm has been mentioned or involved.
+
+Example: "Sudhanva D.S. files application in Valmiki Scam"
+
+Media Appearances:
+
+List of interviews, panel discussions, or podcasts featuring the firm's attorneys.
+
+Press Releases:
+
+Official statements and updates from the firm regarding major cases or events.
+
+Multimedia Gallery:
+
+Images and videos from events, seminars, or media interactions.
+
+Design Tips:
+
+Use a clean, professional layout with easy navigation.
+
+Incorporate the firm's branding elements for consistency.
+
+Ensure content is regularly updated to reflect the firm's latest media engagements.
+
+💼 Careers Page
+
+Careers Page — RCS Law Firm
+
+The Careers page for the RCS Law Firm website (https://rcslawfirm.in/careers
+) was built to showcase available job opportunities and streamline the application process.
+
+Key Features Implemented:
+
+Page Development: The Careers page was designed and developed to match the firm’s branding and provide a professional layout for job listings.
+
+Responsive Design: The page is fully responsive, ensuring an optimal viewing experience across desktop, tablet, and mobile devices. Layouts, text, and buttons adjust seamlessly without any loss of functionality or visual appeal.
+
+WhatsApp Redirect: An "Apply" button was implemented for each job listing. Clicking this button redirects the user to a WhatsApp chat with the firm’s contact number and a predefined message, allowing applicants to easily connect and apply.
+
+Summary:
+The Careers page is fully functional, visually consistent, and mobile-friendly. It provides a user-friendly experience for job seekers and integrates a direct communication channel via WhatsApp to simplify the application process. 
+
+Ensure the page is mobile-responsive for accessibility.
+
+6. RCS CarSmith Motors Website Implementation
+This report details the implementation and design of the Testimonial and Booking/Call-to-Action (CTA) sections for the RCS CarSmith Motors website, submitted for internship review.
+
+1. Testimonial Section Analysis ("WHAT OUR CUSTOMERS SAY")
+Component	Description	Evaluation
+Heading	"WHAT OUR CUSTOMERS SAY"	Clear and direct. Effectively establishes the section's purpose: Social Proof.
+Content	Highlighting "robotic painting" and "exceptional quality." Attributed to a specific customer ("Arjun S") and car model ("BMW X5 Owner").	Excellent. The testimonial is specific, reinforcing the service's key selling point (Robotic Painting) and leveraging a high-end vehicle owner for added credibility.
+Visuals	Image of the attributed car (black BMW X5) next to the quote.	Strong Alignment. Directly links the positive feedback to a visual result, enhancing trust and authenticity.
+Functionality	Inclusion of navigation indicators (dots/squares with an active orange state).	Good. Suggests a carousel/slider functionality, which allows for showcasing multiple testimonials without cluttering the page.
+Design	White text on a black background with minimal orange accents.	Premium and Professional. The dark, high-contrast aesthetic aligns well with the automotive industry, particularly a specialty service like robotic painting.
+
+2. Booking/Call-to-Action (CTA) Section Analysis
+Component	Description	Evaluation
+Messaging	"GIVE YOUR CAR THE FINISH IT DESERVES. EXPERIENCE ROBOTIC PERFECTION TODAY."	Highly Effective. Uses aspirational language ("FINISH IT DESERVES") and highlights the unique value proposition (ROBOTIC PERFECTION), creating urgency and desire.
+Call-to-Action	"BOOK YOUR APPOINTMENT NOW"	Clear and Action-Oriented. The text clearly communicates the next step the user should take.
+Design	Prominent orange button against the dark background.	High Visibility. The use of the accent color ensures the CTA button stands out, maximizing its potential for conversion. The placement below the compelling message follows best practices.
+Visual Context	Subtle outline of a sleek car at the bottom.	Reinforcement. Maintains the high-end automotive brand feel and visual flow.
+
+EXPORT TO SHEETS
+3. Conclusion and Next Steps
+The implemented Testimonial and Booking sections are professionally executed and demonstrate a strong understanding of web design principles and conversion-focused marketing.
+
+Key Strengths for Review:
+
+Brand Consistency: The dark, premium aesthetic successfully supports the high-quality image of RCS CarSmith Motors' "Robotic Painting" service.
+
+Conversion Focus: The CTA section uses a compelling message and a highly visible button, which is essential for driving business action (booking an appointment).
+
+Credibility: The Testimonial section utilizes specific, relevant praise and visual proof to build trust with potential customers.
+
+Recommendations for Further Development (If Applicable):
+
+Functionality: Ensure the "BOOK YOUR APPOINTMENT NOW" button is correctly linked to the booking system or contact form.
+
+A/B Testing: Consider testing different CTA button colors or text to optimize conversion rates in the future.
+
+Accessibility: Confirm that the high-contrast text meets accessibility guidelines for all users.
+
+my adhar card number is 99999999

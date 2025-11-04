@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# RAG Project specific
+# Generated storage files (vectors, embeddings, indices)
+storage/*.pkl
+storage/*.faiss
+storage/*.index
+storage/*.bin
+
+# Keep storage directory but ignore contents
+!storage/.gitkeep
+
+# Uploaded documents (if you want to ignore processed uploads)
+# Uncomment if you don't want to track processed documents
+# data/uploads/
+
+# Model downloads/cache
+.cache/
+models/
+*.model
+
+# Logs
+*.log
+logs/
+
